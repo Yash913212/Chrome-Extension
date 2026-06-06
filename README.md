@@ -21,6 +21,28 @@ npm run build
 
 The build writes a loadable unpacked extension to `dist/` and refreshes the root `background.js` bundle used by the manifest.
 
+## Local API For Postman
+
+Run this command to start a small development API you can inspect with Postman:
+
+```bash
+npm run dev:api
+```
+
+The server listens on `http://localhost:3000` by default.
+
+Available endpoints:
+
+- `GET /health`
+- `GET /api/state`
+- `PUT /api/state`
+- `GET /api/sessions`
+- `POST /api/sessions`
+- `GET /api/notes`
+- `PUT /api/notes`
+- `GET /api/blocked-sites`
+- `PUT /api/blocked-sites`
+
 ## Load in Chrome
 
 1. Open `chrome://extensions`.
